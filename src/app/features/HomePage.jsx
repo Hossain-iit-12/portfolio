@@ -104,6 +104,7 @@ const HomePage = () => {
                                     <h1>UX/UI Design</h1>
                                 </div>
                                 <p>Each one showcases my approach and dedication to detail, creativity</p>
+                                {/* <p>Each one showcases my approach and dedication to detail, creativity</p> */}
 
 
                             </div>
